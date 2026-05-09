@@ -1,6 +1,6 @@
 # 📊 Planlanan İhaleler Takip Uygulaması
 
-Bu uygulama, kamu veya özel sektördeki ihale süreçlerini uçtan uca yönetmek, planlanan işleri takip etmek ve veri tabanı üzerinden dinamik raporlama yapmak amacıyla geliştirilmiş **masaüstü tabanlı bir yönetim panelidir.**
+Bu uygulama, kamu veya özel sektördeki ihale süreçlerini yönetmek, planlanan işleri takip etmek ve veri tabanı üzerinden dinamik raporlama yapmak amacıyla geliştirilmiş **masaüstü tabanlı bir yönetim panelidir.**
 
 ## 🚀 Temel Özellikler
 
@@ -12,13 +12,7 @@ Bu uygulama, kamu veya özel sektördeki ihale süreçlerini uçtan uca yönetme
 
 - **Gelişmiş Filtreleme:** Arama çubukları ve sütun bazlı filtreleme ile binlerce kayıt arasından saniyeler içinde arama yapabilme.
 
-### 2. Akıllı Hesaplama ve Ceza Modülü
-
-- **Gecikme Cezası Hesaplama:** Kısmi kabulün olmadığı durumlarda, ceza tutarını toplam sözleşme bedeli üzerinden otomatik hesaplayan yasal mevzuata uygun mantık.
-
-- **Tarih Takibi:** Kritik teslim tarihlerini ve "Parti Son Teslim Tarihi" gibi özel alanları izleyerek kullanıcıyı bilgilendirme.
-
-### 3. Veri Yönetimi ve Entegrasyon
+### 2. Veri Yönetimi ve Entegrasyon
 
 - **SQLite Veritabanı:** Tüm verilerin yerel bir `veriler.db` dosyasında güvenli ve hızlı bir şekilde saklanması.
 
@@ -26,7 +20,7 @@ Bu uygulama, kamu veya özel sektördeki ihale süreçlerini uçtan uca yönetme
 
 - **Pandas Entegrasyonu:** Büyük veri setlerinin `concat`, `isna` ve veri tipi dönüşümleri (`convert_dtypes`) gibi fonksiyonlarla hızlı manipülasyonu.
 
-### 4. Modern Kullanıcı Arayüzü (UI)
+### 3. Modern Kullanıcı Arayüzü (UI)
 
 - **Framework:** Python tabanlı **PySide / PyQt** kütüphanesi ile geliştirilmiş kararlı arayüz.
 
@@ -69,7 +63,7 @@ Bu proje **MIT Lisansı** altında korunmaktadır.
 
 - **Atıf:** Yazılımın ve telif hakkı bildiriminin kopyaları, yazılımın tüm kopyalarına veya önemli bölümlerine dahil edilmelidir.
 
-## 📅 Yakında Eklenecek Özellikler (Roadmap)
+## 📅 Eklenmesi Planlanan Özellikler
 
 - **Web & Mobil Geçişi:** TypeScript ve Firebase altyapısı ile tarayıcı tabanlı erişim.
 
@@ -77,7 +71,9 @@ Bu proje **MIT Lisansı** altında korunmaktadır.
 
 - **Bulut Senkronizasyonu:** Verilerin farklı cihazlar arasında anlık güncellenmesi.## Uygulama Özellikleri ve Ekran Görüntüleri;
 
-## Uygulama Ekran Görüntüleric
+## Uygulama Ekran Görüntüleri
+
+### Linux Ekran Görüntüleri:
 
 ![planlanan_ihaleler_01](img/planlanan_ihaleler_01.png)
 
